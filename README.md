@@ -11,10 +11,6 @@ I am a Full-Stack Developer on a specialized track to become an AI/ML Engineer. 
 
 **Database & DevOps:** ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 📈 GitHub Stats
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=byte-muneeb&show_icons=true&theme=tokyonight" alt="Muneeb's GitHub stats" />
-</div>
 
 ### 📫 Let's Connect!
 - **LinkedIn:** www.linkedin.com/in/muneeb-ahmed-siddiqui
