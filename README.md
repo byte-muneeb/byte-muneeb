@@ -1,16 +1,17 @@
-<!-- Animated Waving Gradient Header -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Muneeb%20Ahmed%20Siddiqui&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20%26%20AI%20Systems%20Builder&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
-</div>
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Muneeb%20Ahmed%20Siddiqui&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20and%20AI%20Systems%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+</p>
 
-<!-- Animated Typing Sub-headline -->
-<div align="center">
+<!-- Animated Typing Tagline -->
+<p align="center">
   <a href="https://github.com/byte-muneeb">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI-Native+Developer+Tools+%26+RAG+Systems;Full-Stack+Engineer+(Python+%7C+TypeScript+%7C+React+%7C+FastAPI);BSSE+Undergraduate+%40+UIT+University+%7C+Ex-Finosys+Intern;Crafting+Autonomous+SE+Tooling+%26+Clean+Interfaces" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+AI-Native+Developer+Tools;Crafting+Autonomous+SE+Systems;Full-Stack+%7C+RAG+%7C+Distributed+Apps;BSSE+Undergraduate+%40+UIT+University" alt="Typing SVG" />
   </a>
-</div>
+</p>
 
-<div align="center">
+<!-- Social & Profile Counter Badges -->
+<p align="center">
   <a href="https://www.linkedin.com/in/muneeb-ahmed-siddiqui">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -18,10 +19,10 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/byte-muneeb?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=byte-muneeb&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+  <img src="https://komarev.com/ghpvc/?username=byte-muneeb&label=Profile%20Views&color=06B6D4&style=for-the-badge" alt="Profile Views" />
+</p>
 
 <br/>
 
@@ -51,39 +52,38 @@ Software Engineering undergraduate at **UIT University** and former **Full-Stack
 
 ### Tech Stack & Tools
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,vite,figma&theme=dark" alt="Languages and Frontend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,redis,docker,git,githubactions,vercel&theme=dark" alt="Backend, Data and DevOps" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,vite,figma" alt="Languages & Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,redis,docker,git,githubactions,vercel" alt="Backend, Data & DevOps" />
+</p>
 
 <br/>
 
 ### GitHub Activity & Contribution Snake
 
-<!-- Auto-updating Contribution Snake (requires the GitHub Action below) -->
-<div align="center">
+<!-- Runs automatically after .github/workflows/snake.yml executes once in the Actions tab -->
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byte-muneeb/byte-muneeb/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byte-muneeb/byte-muneeb/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/byte-muneeb/byte-muneeb/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/byte-muneeb/byte-muneeb/output/github-contribution-grid-snake.svg" />
   </picture>
-</div>
+</p>
 
-<br/>
+<p align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=byte-muneeb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4" alt="Muneeb's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=byte-muneeb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=byte-muneeb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4" alt="Muneeb's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byte-muneeb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=byte-muneeb&theme=tokyonight&hide_border=true&background=0D1117&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=byte-muneeb&bg_color=0D1117&color=38BDF8&line=06B6D4&point=F8FAFC&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+</p>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=byte-muneeb&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-<!-- Animated Waving Footer -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer Banner" />
-</div>
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=110&section=footer" width="100%" alt="Footer Wave" />
+</p>
