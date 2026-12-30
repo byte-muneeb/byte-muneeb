@@ -1,7 +1,7 @@
 # Hi there, I'm Muneeb! 👋
 
 ### 👨‍💻 About Me
-I am a Full-Stack Developer on a specialized track to become an AI/ML Engineer. I bridge the gap between heavy backend systems, artificial intelligence, and sleek, modern user experiences. 
+Almost Software Engineer 
 
 ### 🛠️ Tech Stack & Tools
 
