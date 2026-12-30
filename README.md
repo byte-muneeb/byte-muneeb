@@ -8,11 +8,11 @@
   <a href="https://github.com/byte-muneeb"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&height=40&lines=Building+AI-Native+Developer+Tools;Crafting+Autonomous+Software+Agents;Full-Stack+%7C+RAG+%7C+Distributed+Systems;BSSE+Undergraduate+%40+UIT+University" alt="Typing SVG" /></a>
 </p>
 
-<!-- Live GitHub Metric Pills -->
+<!-- Live Metric & Status Pills -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=byte-muneeb&label=Profile%20Views&color=06B6D4&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/byte-muneeb?label=Followers&color=1E3A8A&style=flat-square" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/byte-muneeb?label=Stars&color=0F172A&style=flat-square" alt="Stars" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-1E3A8A?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Building%20GateTrace%20%26%20VibeSE-0F172A?style=flat-square" alt="Status" />
 </p>
 
 <!-- Gradient Divider -->
